@@ -45,4 +45,4 @@ yarn-error.log*
 package-lock.json
 dist/
 public/plugins/
-public/dist/
+public/dist
